@@ -1,0 +1,216 @@
+/* THEME */
+:root {
+  --bg: #f4f4f4;
+  --text: #222;
+  --card: #fff;
+  --border: #d4d4d4;
+  --accent: #0d6efd;
+}
+
+.dark {
+  --bg: #0e0e0e;
+  --text: #fff;
+  --card: #1a1a1a;
+  --border: #444;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background: var(--card);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.dark-btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 6px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.dark-btn:hover {
+  background: #0a58ca;
+}
+
+/* SEARCH BAR */
+#searchInput {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+/* FORM */
+.form-box {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* PROFILE IMAGE */
+.image-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+#previewImg {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+}
+
+#photoInput {
+  width: 160px;
+}
+
+/* INPUTS */
+.inputs {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inputs input,
+.inputs select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+}
+
+/* SAVE BUTTON */
+button#addBtn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+button#addBtn:hover {
+  background: #0a58ca;
+}
+
+/* CONTACT CARDS */
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: var(--card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.contact-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+}
+
+/* CONTACT INFO */
+.contact-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.group-tag {
+  display: inline-block; 
+  width: fit-content;    
+  padding: 3px 10px;     
+  border-radius: 6px;
+  background: var(--accent);
+  color: white;
+  font-size: 12px;
+  margin-left: 0;       
+}
+
+
+/* EDIT & DELETE BUTTONS */
+.edit-btn,
+.delete-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  margin-left: 5px;
+}
+
+.edit-btn { background: #198754; }
+.delete-btn { background: red; }
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .container {
+    padding: 15px;
+  }
+
+  #previewImg {
+    width: 80px;
+    height: 80px;
+  }
+
+  .inputs input,
+  .inputs select,
+  button#addBtn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+}

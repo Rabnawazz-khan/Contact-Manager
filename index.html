@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h1>Contact Manager</h1>
+    <button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+  </div>
+
+  <!-- Search -->
+  <input type="text" id="searchInput" placeholder="Search contact..." onkeyup="searchContacts()">
+
+  <!-- Contact Form -->
+  <div class="form-box">
+    <h3>Add / Edit Contact</h3>
+
+    <div class="image-section">
+      <img id="previewImg" src="default-avatar.png">
+      <input type="file" id="photoInput" accept="image/*" onchange="previewPhoto()">
+    </div>
+
+    <div class="inputs">
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="text" id="phone" placeholder="Phone Number">
+      <input type="email" id="email" placeholder="Email">
+
+      <select id="group">
+        <option value="Family">Family</option>
+        <option value="Friends">Friends</option>
+        <option value="Work">Work</option>
+      </select>
+
+      <button onclick="saveContact()" id="addBtn">Save Contact</button>
+    </div>
+  </div>
+
+  <h2>All Contacts</h2>
+  <div id="contactList"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
